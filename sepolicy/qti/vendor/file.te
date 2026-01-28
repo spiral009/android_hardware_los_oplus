@@ -13,7 +13,7 @@ type vendor_proc_wireless, fs_type, proc_type;
 
 # Display
 type vendor_proc_display, fs_type, proc_type;
-
+type hal_lineage_livedisplay_qti_exec, exec_type, file_type, vendor_file_type;
 # Engineering
 type vendor_proc_engineer, fs_type, proc_type;
 
@@ -70,6 +70,9 @@ type oppo_reserve_media_log, file_type;
 type oppo_reserve_radio_file, file_type, oplus_reserve_radio_file_type;
 type oppo_reserve_system_config, file_type;
 type oppo_reserve_system_file, file_type;
+type vendor_sysfs_soc_sensitive, file_type;
+
+
 
 # Secure
 type vendor_proc_oppo_secure_common_file, fs_type, proc_type;

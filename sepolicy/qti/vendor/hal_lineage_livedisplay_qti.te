@@ -1,1 +1,8 @@
+#ifndef RECOVERY
+type hal_lineage_livedisplay_qti, domain;
+
+allow hal_lineage_livedisplay_qti graphics_device:chr_file { getattr open read ioctl };
+#endif
+
 allow hal_lineage_livedisplay_qti graphics_device:chr_file rw_file_perms;
+
